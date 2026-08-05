@@ -1,0 +1,155 @@
+window.questionBank = {
+{
+  "code": 0,
+  "data": {
+    "lastId": null,
+    "topics": [
+      {
+        "analysis": "姿态爬升：升率不够，增大俯仰角",
+        "answers": [
+          {
+            "answer": "柔和减小俯仰角",
+            "answerCode": "A",
+            "answerImg": null,
+            "isRight": false
+          },
+          {
+            "answer": "柔和增大俯仰角",
+            "answerCode": "B",
+            "answerImg": null,
+            "isRight": true
+          },
+          {
+            "answer": "迅速停止爬升",
+            "answerCode": "C",
+            "answerImg": null,
+            "isRight": false
+          }
+        ],
+        "chapterId": "68baf471e4b056444cce573b",
+        "id": "68baf472e4b056444cce57c9",
+        "isFavorite": false,
+        "isRight": null,
+        "licenseType": "c225cbfa1cf6f8b5d820125d2b50fb42",
+        "question": "姿态遥控模式下操纵无人机爬升，飞机爬升率过小时，下列正确的操纵是（）。",
+        "questionImg": "",
+        "questionType": 1,
+        "tx": 1,
+        "txtExplain": "<p>在姿态遥控模式下操纵无人机爬升时，如果爬升率过小，说明飞机的上升角度不够，此时应柔和增大俯仰角，以增加爬升率。</p>",
+        "uavType": "8b7421ac65e476104bf41d0451637d2f",
+        "videoExplain": "https://cdn.dikongwanjia.com/20251225/f9c13aeadce5f847940b79cf471a5ce8_姿态遥控模式下操纵无人机爬升，飞机爬升率过小时，下列正确的操纵是(B)-1_batch.mp4",
+        "wrongCount": null
+      },
+      {
+        "analysis": "姿态爬升：速度不够，减小俯仰角",
+        "answers": [
+          {
+            "answer": "迅速减小俯仰角",
+            "answerCode": "A",
+            "answerImg": null,
+            "isRight": true
+          },
+          {
+            "answer": "柔和增大俯仰角",
+            "answerCode": "B",
+            "answerImg": null,
+            "isRight": false
+          },
+          {
+            "answer": "迅速关闭发动机",
+            "answerCode": "C",
+            "answerImg": null,
+            "isRight": false
+          }
+        ],
+        "chapterId": "68baf471e4b056444cce573b",
+        "id": "68baf472e4b056444cce57ca",
+        "isFavorite": false,
+        "isRight": null,
+        "licenseType": "c225cbfa1cf6f8b5d820125d2b50fb42",
+        "question": "姿态遥控模式下操纵无人机爬升，飞机速度减小太多时，下列正确的操纵是（）。",
+        "questionImg": "",
+        "questionType": 1,
+        "tx": 1,
+        "txtExplain": "<p>飞机速度减小太多时，说明飞机可能处于失速状态或动力不足，此时应迅速减小俯仰角，降低爬升率，以恢复速度。</p>",
+        "uavType": "8b7421ac65e476104bf41d0451637d2f",
+        "videoExplain": "",
+        "wrongCount": null
+      },
+      {
+        "analysis": "姿态爬升：偏低就向后拉杆（顶杆下，拉杆上）",
+        "answers": [
+          {
+            "answer": "应柔和地向前顶杆",
+            "answerCode": "A",
+            "answerImg": null,
+            "isRight": false
+          },
+          {
+            "answer": "应柔和地向后带杆",
+            "answerCode": "B",
+            "answerImg": null,
+            "isRight": true
+          },
+          {
+            "answer": "应柔和地向右扭舵",
+            "answerCode": "C",
+            "answerImg": null,
+            "isRight": false
+          }
+        ],
+        "chapterId": "68baf471e4b056444cce573b",
+        "id": "68baf472e4b056444cce57cb",
+        "isFavorite": false,
+        "isRight": null,
+        "licenseType": "c225cbfa1cf6f8b5d820125d2b50fb42",
+        "question": "姿态遥控模式下操纵无人机爬升，俯仰角偏低时，下列正确的操纵是（）。",
+        "questionImg": "",
+        "questionType": 1,
+        "tx": 1,
+        "txtExplain": "<p>俯仰角偏低时，飞机爬升角度不足，为了增加爬升角度，应柔和地向后带杆，使飞机抬头。</p>",
+        "uavType": "8b7421ac65e476104bf41d0451637d2f",
+        "videoExplain": "https://cdn.dikongwanjia.com/20251225/7d578998c73c561d63a2419abab402e0_姿态遥控模式下操纵无人机爬升，俯仰角偏低时，下列正确的操纵是(B)-1_batch.mp4",
+        "wrongCount": null
+      },
+      {
+        "analysis": "姿态爬升：偏高就向前顶杆（顶杆下，拉杆上）",
+        "answers": [
+          {
+            "answer": "应柔和地向前顶杆",
+            "answerCode": "A",
+            "answerImg": null,
+            "isRight": true
+          },
+          {
+            "answer": "应柔和地向后带杆",
+            "answerCode": "B",
+            "answerImg": null,
+            "isRight": false
+          },
+          {
+            "answer": "应柔和地向右扭舵",
+            "answerCode": "C",
+            "answerImg": null,
+            "isRight": false
+          }
+        ],
+        "chapterId": "68baf471e4b056444cce573b",
+        "id": "68baf472e4b056444cce57cc",
+        "isFavorite": false,
+        "isRight": null,
+        "licenseType": "c225cbfa1cf6f8b5d820125d2b50fb42",
+        "question": "姿态遥控模式下操纵无人机爬升，俯仰角偏高时，下列正确的操纵是（）。",
+        "questionImg": "",
+        "questionType": 1,
+        "tx": 1,
+        "txtExplain": "<p>俯仰角偏高时，飞机爬升角度过大，可能导致速度减小甚至失速，此时应柔和地向前顶杆，使飞机低头，减小爬升角度。</p>",
+        "uavType": "8b7421ac65e476104bf41d0451637d2f",
+        "videoExplain": "https://cdn.dikongwanjia.com/20251225/6ca2dff06a1e56aba6b7cc0b567c114b_姿态遥控模式下操纵无人机爬升，俯仰角偏高时，下列正确的操纵是(A)-1(1)_batch.mp4",
+        "wrongCount": null
+      }
+    ]
+  },
+  "msg": "成功"
+}
+}
