@@ -1,4 +1,3 @@
-window.questionBank = {
 {
   "code": 0,
   "data": {
@@ -151,5 +150,4 @@ window.questionBank = {
     ]
   },
   "msg": "成功"
-}
 }
