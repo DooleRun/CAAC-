@@ -1,0 +1,186 @@
+{
+  "code": 0,
+  "data": [
+    {
+      "analysis": "进而形成一个圆",
+      "answers": [
+        {
+          "answer": "自动倾斜器运动，通过周期变距实现主旋翼在旋转面不同位置阻力不同，实现俯仰与滚转",
+          "answerCode": "A",
+          "answerImg": null,
+          "isRight": false
+        },
+        {
+          "answer": "自动倾斜器运动，通过周期变距实现主旋翼在桨盘前后左右桨距的不同，进而形成一个圆面上前后左右升力的不同，实现俯仰与滚转操纵",
+          "answerCode": "B",
+          "answerImg": null,
+          "isRight": true
+        },
+        {
+          "answer": "自动倾斜器运动，通过周期变距实现主旋翼在旋转面不同位置拉力不同，实现俯仰与滚转",
+          "answerCode": "C",
+          "answerImg": null,
+          "isRight": false
+        }
+      ],
+      "chapterId": null,
+      "id": "68db51b3e4b01599d4e66c3b",
+      "isFavorite": false,
+      "isRight": null,
+      "licenseType": "c225cbfa1cf6f8b5d820125d2b50fb42",
+      "question": "关于直升机如何实现俯仰和滚转，以下正确的是？",
+      "questionImg": null,
+      "questionType": 4,
+      "tx": 1,
+      "txtExplain": "<p>直升机俯仰和滚转的核心是周期变距。自动倾斜器带动桨叶，使桨盘不同方位桨距变化，进而改变对应位置升力，形成升力差产生力矩，最终实现姿态调整，该表述精准匹配其操控原理。</p>",
+      "uavType": "8b7421ac65e476104bf41d0451637d2f",
+      "videoExplain": null,
+      "wrongCount": null
+    },
+    {
+      "analysis": "总距 先最小再最大",
+      "answers": [
+        {
+          "answer": "主旋翼总距先降到最低，接地前提高到最大",
+          "answerCode": "A",
+          "answerImg": null,
+          "isRight": true
+        },
+        {
+          "answer": "保持主旋翼总距不变",
+          "answerCode": "B",
+          "answerImg": null,
+          "isRight": false
+        },
+        {
+          "answer": "主旋翼总距先提到最大，接地前总距降低到最低",
+          "answerCode": "C",
+          "answerImg": null,
+          "isRight": false
+        }
+      ],
+      "chapterId": null,
+      "id": "68db51b3e4b01599d4e66c3c",
+      "isFavorite": false,
+      "isRight": null,
+      "licenseType": "c225cbfa1cf6f8b5d820125d2b50fb42",
+      "question": "无人直升机在姿态遥控状态下，如出现动力失效则正确的处理方法是？",
+      "questionImg": "",
+      "questionType": 4,
+      "tx": 1,
+      "txtExplain": "<p><span style=\"color: rgb(51, 51, 51); background-color: rgb(255, 255, 255); font-size: 14px;\">本题与另一题“直升机动力失效”答案一致“</span><span style=\"color: rgb(54, 88, 226); background-color: rgb(255, 255, 255); font-size: 14px;\"><strong>总距 先最小再最大</strong></span><span style=\"color: rgb(51, 51, 51); background-color: rgb(255, 255, 255); font-size: 14px;\">”</span></p><p><span style=\"color: rgb(51, 51, 51); background-color: rgb(255, 255, 255); font-size: 14px;\">直升机发动机失效后通过</span><span style=\"color: rgb(51, 51, 51); background-color: rgb(255, 255, 255); font-size: 14px;\"><strong>旋翼自转</strong></span><span style=\"color: rgb(51, 51, 51); background-color: rgb(255, 255, 255); font-size: 14px;\">实现可控垂直下降的应急飞行状态，称为“自转下滑/自传下降”。</span></p><p>发动机没了动力 → <strong>打负总距</strong>，减小桨叶迎角、让旋翼靠下降气流自己转起来、转得很快（储存动能） → 离地数米时，猛地<strong>提总距</strong>，把旋翼的转动能量一下子挤成向上的升力，像垫了一个气垫，直升机就能轻缓落地。</p><p>(直升机失去动力而下降、旋翼转速逐渐降低，这时要先“<strong>收总距</strong>”，旋翼阻力减小使得转速不会快速下降至危险的低转速。随着直升机下降速度的增加，风车效应使旋翼逐渐加速至期望的稳定转速状态。)</p><p>（依据：中国航空协会发布的《直升机典型关键技术“自转着陆”解密》）</p>",
+      "uavType": "8b7421ac65e476104bf41d0451637d2f",
+      "videoExplain": "",
+      "wrongCount": null
+    },
+    {
+      "analysis": "左上右下+向上偏",
+      "answers": [
+        {
+          "answer": "副翼左上右下，升降舵向上偏",
+          "answerCode": "A",
+          "answerImg": null,
+          "isRight": true
+        },
+        {
+          "answer": "副翼左上右下，升降舵向下偏",
+          "answerCode": "B",
+          "answerImg": null,
+          "isRight": false
+        },
+        {
+          "answer": "副翼左下右上，升降舵向上偏",
+          "answerCode": "C",
+          "answerImg": null,
+          "isRight": false
+        }
+      ],
+      "chapterId": null,
+      "id": "68db51b3e4b01599d4e66c3d",
+      "isFavorite": false,
+      "isRight": null,
+      "licenseType": "c225cbfa1cf6f8b5d820125d2b50fb42",
+      "question": "常规布局固定翼无人机要实现向左滚转和上仰姿态，舵面的偏转方向应该（）。",
+      "questionImg": "",
+      "questionType": 4,
+      "tx": 1,
+      "txtExplain": "<p><strong>舵面操作与结果</strong>：</p><p>副翼→操作：压左→<span style=\"color: rgb(66, 144, 247);\"><u><strong>左副翼偏上；右副翼偏下</strong></u></span>→左升力↓右升力↑→实现“左滚转”</p><p>升降舵→操作：上拉→<span style=\"color: rgb(66, 144, 247);\"><strong>升降舵上偏</strong></span>→迎角增加升力↑→实现“上仰”</p><p><img src=\"https://dkwj.oss-cn-hangzhou.aliyuncs.com/9f51bf850bda110980052edb3ce48e02.png\" alt=\"\" data-href=\"\" style=\"\"/></p><p>鼠鼠老师小课堂：</p><p>1.飞机靠副翼沿着纵轴控制“横滚”动作。</p><p>想实现“<span style=\"color: rgb(54, 88, 226);\"><strong>左滚转</strong></span>”需要“左升力小右升力大”</p><p>舵面操作动作为“<strong>向左稍压副翼杆量</strong>”</p><p>会造左副翼向上偏，副翼向下偏，也就是“<span style=\"color: rgb(54, 88, 226);\"><strong>左上右下</strong></span>”</p><p>（鼠鼠老师教大家一个秘诀：<u>副翼压谁谁小（升力），压谁谁上（副翼上偏）</u>。</p><p>2.拉杆→升降舵上偏→飞机上仰、抬头</p><li style=\"text-align: left;\"> &nbsp; &nbsp;推杆→升降舵下偏→飞机低头、俯冲</li><p>蓝皮书描述：当升降舵推杆,飞机头向下倾斜时,迎角降低。</p><p style=\"text-align: left;\"><br></p>",
+      "uavType": "8b7421ac65e476104bf41d0451637d2f",
+      "videoExplain": "",
+      "wrongCount": null
+    },
+    {
+      "analysis": "倒锥",
+      "answers": [
+        {
+          "answer": "正锥面",
+          "answerCode": "A",
+          "answerImg": null,
+          "isRight": false
+        },
+        {
+          "answer": "倒锥面",
+          "answerCode": "B",
+          "answerImg": null,
+          "isRight": true
+        },
+        {
+          "answer": "平面",
+          "answerCode": "C",
+          "answerImg": null,
+          "isRight": false
+        }
+      ],
+      "chapterId": null,
+      "id": "68db51b3e4b01599d4e66c3e",
+      "isFavorite": false,
+      "isRight": null,
+      "licenseType": "c225cbfa1cf6f8b5d820125d2b50fb42",
+      "question": "多轴单个桨叶旋转锥面是()。",
+      "questionImg": null,
+      "questionType": 4,
+      "tx": 1,
+      "txtExplain": "<p>多轴桨叶旋转时，受空气阻力和升力分布影响，桨叶会向上倾斜，形成尖端高于桨根的锥形面。该锥形面开口朝下，符合 “倒锥面” 的形态特征，而非开口朝上的正锥面或无倾斜的平面。</p>",
+      "uavType": "8b7421ac65e476104bf41d0451637d2f",
+      "videoExplain": null,
+      "wrongCount": null
+    },
+    {
+      "analysis": "THR-油门-上下；ELE-升降舵-前后俯仰",
+      "answers": [
+        {
+          "answer": "THR(上升、下降)ELE(前后、俯仰)",
+          "answerCode": "A",
+          "answerImg": null,
+          "isRight": true
+        },
+        {
+          "answer": "THR(前后、俯仰)ELE(上升、下降)",
+          "answerCode": "B",
+          "answerImg": null,
+          "isRight": false
+        },
+        {
+          "answer": "THR(上升、前后)ELE(下降、俯仰)",
+          "answerCode": "C",
+          "answerImg": null,
+          "isRight": false
+        }
+      ],
+      "chapterId": null,
+      "id": "68db51b3e4b01599d4e66c3f",
+      "isFavorite": false,
+      "isRight": null,
+      "licenseType": "c225cbfa1cf6f8b5d820125d2b50fb42",
+      "question": "用于起降的遥控器中在THR、ELE通道分别控制多旋翼无人机的（）。",
+      "questionImg": null,
+      "questionType": 4,
+      "tx": 1,
+      "txtExplain": "<p>THR 是 Throttle（油门）的缩写，核心功能是通过调节动力输出控制多旋翼上升或下降；ELE 是 Elevator（升降舵）的缩写，对应多旋翼的前后飞行与俯仰姿态调整，符合遥控器通道的标准控制逻辑。</p>",
+      "uavType": "8b7421ac65e476104bf41d0451637d2f",
+      "videoExplain": null,
+      "wrongCount": null
+    }
+  ],
+  "msg": "成功"
+}
